@@ -65,4 +65,4 @@ Emails sent to `agent-vik@victor42.work` are forwarded to Victor42, who may rela
 
 ---
 
-*Created by [Victor42](https://victor42.work)*
+Created by [Victor42](https://victor42.work/)
